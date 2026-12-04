@@ -1,7 +1,8 @@
 # kinzhal.space — static site for every Kinzhal game.
-# The site is published as-is from the prebuilt site/ folder (no generator step).
+# The site is published from the prebuilt site/ folder. The build step only swaps placeholder icons for each
+# game's real App Store icon, read from Kinzhal Nest (scripts/fetch-icons.mjs); it never fails the build.
 [build]
-  command = "echo 'Publishing prebuilt site/ folder'"
+  command = "node scripts/fetch-icons.mjs"
   publish = "site"
 
 [build.environment]
