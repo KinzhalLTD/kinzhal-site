@@ -15,6 +15,48 @@
   status = 301
   force = true
 
+# Duplicate listings removed (same game under two names): keep old links working.
+[[redirects]]
+  from = "/stellar-drop-arcade/*"
+  to = "/nova-drop/:splat"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/stellar-drop-arcade"
+  to = "/nova-drop/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/cyber-spaceship/*"
+  to = "/novadrift/:splat"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/cyber-spaceship"
+  to = "/novadrift/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/sarab/*"
+  to = "/sandstorm/:splat"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/sarab"
+  to = "/sandstorm/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/race/*"
+  to = "/durub-ksa/:splat"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/race"
+  to = "/durub-ksa/"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]

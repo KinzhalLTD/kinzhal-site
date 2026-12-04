@@ -40,12 +40,6 @@ Nuha Chess
   Privacy Policy URL: https://kinzhal.space/nuha-chess/privacy/
   Terms (EULA) URL:   https://kinzhal.space/nuha-chess/terms/
 
-Cyber Spaceship
-  Marketing URL:      https://kinzhal.space/cyber-spaceship/
-  Support URL:        https://kinzhal.space/cyber-spaceship/support/
-  Privacy Policy URL: https://kinzhal.space/cyber-spaceship/privacy/
-  Terms (EULA) URL:   https://kinzhal.space/cyber-spaceship/terms/
-
 Starlight Glide
   Marketing URL:      https://kinzhal.space/starlight-glide/
   Support URL:        https://kinzhal.space/starlight-glide/support/
@@ -124,23 +118,11 @@ Nova Drop
   Privacy Policy URL: https://kinzhal.space/nova-drop/privacy/
   Terms (EULA) URL:   https://kinzhal.space/nova-drop/terms/
 
-Stellar Drop Arcade
-  Marketing URL:      https://kinzhal.space/stellar-drop-arcade/
-  Support URL:        https://kinzhal.space/stellar-drop-arcade/support/
-  Privacy Policy URL: https://kinzhal.space/stellar-drop-arcade/privacy/
-  Terms (EULA) URL:   https://kinzhal.space/stellar-drop-arcade/terms/
-
 Saudi Crossword Quest
   Marketing URL:      https://kinzhal.space/saudi-crossword-quest/
   Support URL:        https://kinzhal.space/saudi-crossword-quest/support/
   Privacy Policy URL: https://kinzhal.space/saudi-crossword-quest/privacy/
   Terms (EULA) URL:   https://kinzhal.space/saudi-crossword-quest/terms/
-
-Kinzhal Race
-  Marketing URL:      https://kinzhal.space/race/
-  Support URL:        https://kinzhal.space/race/support/
-  Privacy Policy URL: https://kinzhal.space/race/privacy/
-  Terms (EULA) URL:   https://kinzhal.space/race/terms/
 
 Aether Levels
   Marketing URL:      https://kinzhal.space/aether-levels/
@@ -153,12 +135,6 @@ Bahar
   Support URL:        https://kinzhal.space/bahar/support/
   Privacy Policy URL: https://kinzhal.space/bahar/privacy/
   Terms (EULA) URL:   https://kinzhal.space/bahar/terms/
-
-Sarab: The Mirage Ruins
-  Marketing URL:      https://kinzhal.space/sarab/
-  Support URL:        https://kinzhal.space/sarab/support/
-  Privacy Policy URL: https://kinzhal.space/sarab/privacy/
-  Terms (EULA) URL:   https://kinzhal.space/sarab/terms/
 
 Aeloria: Age of Crowns
   Marketing URL:      https://kinzhal.space/aeloria/
