@@ -40,16 +40,6 @@
   "appStoreId": ""
  },
  {
-  "slug": "cyber-spaceship",
-  "name": "Cyber Spaceship",
-  "nameAr": "Cyber Spaceship",
-  "genre": "Arcade · space shooter",
-  "genreAr": "أركيد · مركبات فضائية",
-  "status": "dev",
-  "color": "#9b7bff",
-  "appStoreId": ""
- },
- {
   "slug": "starlight-glide",
   "name": "Starlight Glide",
   "nameAr": "Starlight Glide",
@@ -180,16 +170,6 @@
   "appStoreId": ""
  },
  {
-  "slug": "stellar-drop-arcade",
-  "name": "Stellar Drop Arcade",
-  "nameAr": "Stellar Drop Arcade",
-  "genre": "Arcade · drop",
-  "genreAr": "أركيد · إسقاط",
-  "status": "dev",
-  "color": "#c4ff3d",
-  "appStoreId": ""
- },
- {
   "slug": "saudi-crossword-quest",
   "name": "Saudi Crossword Quest",
   "nameAr": "Saudi Crossword Quest",
@@ -197,16 +177,6 @@
   "genreAr": "كلمات · كلمات متقاطعة",
   "status": "dev",
   "color": "#ff4f6e",
-  "appStoreId": ""
- },
- {
-  "slug": "race",
-  "name": "Kinzhal Race",
-  "nameAr": "Kinzhal Race",
-  "genre": "Racing",
-  "genreAr": "سباق",
-  "status": "dev",
-  "color": "#9b7bff",
   "appStoreId": ""
  },
  {
@@ -228,17 +198,6 @@
   "status": "dev",
   "color": "#2effa8",
   "appStoreId": ""
- },
- {
-  "slug": "sarab",
-  "name": "Sarab: The Mirage Ruins",
-  "nameAr": "سراب: أطلال السراب",
-  "genre": "Platformer · puzzle · roguelite",
-  "genreAr": "منصات · ألغاز · روغلايت",
-  "status": "dev",
-  "color": "#ffb22e",
-  "appStoreId": "",
-  "steamAppId": ""
  },
  {
   "slug": "aeloria",
