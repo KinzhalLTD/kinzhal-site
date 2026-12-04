@@ -1,0 +1,2 @@
+# Kinzhal LTD Co. – one app-ads.txt for every app and game (AdMob reads it from the developer website).
+google.com, pub-5681105275743934, DIRECT, f08c47fec0942fa0

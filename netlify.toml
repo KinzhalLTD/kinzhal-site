@@ -1,7 +1,8 @@
-# kinzhal.space — static site for every Kinzhal game. Netlify runs the build on every push.
+# kinzhal.space — static site for every Kinzhal game.
+# The site is published as-is from the prebuilt site/ folder (no generator step).
 [build]
-  command = "node build.mjs"
-  publish = "public"
+  command = "echo 'Publishing prebuilt site/ folder'"
+  publish = "site"
 
 [build.environment]
   NODE_VERSION = "20"
