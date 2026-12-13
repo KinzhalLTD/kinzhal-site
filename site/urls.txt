@@ -1,4 +1,4 @@
-Hanzi Path
+Hanzi Path (live: https://apps.apple.com/sa/app/hanzi-path/id6839345746)
   Marketing URL:      https://kinzhal.space/hanzi-path/
   Support URL:        https://kinzhal.space/hanzi-path/support/
   Privacy Policy URL: https://kinzhal.space/hanzi-path/privacy/
@@ -9,6 +9,54 @@ Cipher Path
   Support URL:        https://kinzhal.space/cipher-path/support/
   Privacy Policy URL: https://kinzhal.space/cipher-path/privacy/
   Terms (EULA) URL:   https://kinzhal.space/cipher-path/terms/
+
+German Path
+  Marketing URL:      https://kinzhal.space/german-path/
+  Support URL:        https://kinzhal.space/german-path/support/
+  Privacy Policy URL: https://kinzhal.space/german-path/privacy/
+  Terms (EULA) URL:   https://kinzhal.space/german-path/terms/
+
+Russian Path
+  Marketing URL:      https://kinzhal.space/russian-path/
+  Support URL:        https://kinzhal.space/russian-path/support/
+  Privacy Policy URL: https://kinzhal.space/russian-path/privacy/
+  Terms (EULA) URL:   https://kinzhal.space/russian-path/terms/
+
+Urdu Path
+  Marketing URL:      https://kinzhal.space/urdu-path/
+  Support URL:        https://kinzhal.space/urdu-path/support/
+  Privacy Policy URL: https://kinzhal.space/urdu-path/privacy/
+  Terms (EULA) URL:   https://kinzhal.space/urdu-path/terms/
+
+Italian Path
+  Marketing URL:      https://kinzhal.space/italian-path/
+  Support URL:        https://kinzhal.space/italian-path/support/
+  Privacy Policy URL: https://kinzhal.space/italian-path/privacy/
+  Terms (EULA) URL:   https://kinzhal.space/italian-path/terms/
+
+Pashto Path
+  Marketing URL:      https://kinzhal.space/pashto-path/
+  Support URL:        https://kinzhal.space/pashto-path/support/
+  Privacy Policy URL: https://kinzhal.space/pashto-path/privacy/
+  Terms (EULA) URL:   https://kinzhal.space/pashto-path/terms/
+
+Hindi Path
+  Marketing URL:      https://kinzhal.space/hindi-path/
+  Support URL:        https://kinzhal.space/hindi-path/support/
+  Privacy Policy URL: https://kinzhal.space/hindi-path/privacy/
+  Terms (EULA) URL:   https://kinzhal.space/hindi-path/terms/
+
+Turkish Path
+  Marketing URL:      https://kinzhal.space/turkish-path/
+  Support URL:        https://kinzhal.space/turkish-path/support/
+  Privacy Policy URL: https://kinzhal.space/turkish-path/privacy/
+  Terms (EULA) URL:   https://kinzhal.space/turkish-path/terms/
+
+Spanish Path
+  Marketing URL:      https://kinzhal.space/spanish-path/
+  Support URL:        https://kinzhal.space/spanish-path/support/
+  Privacy Policy URL: https://kinzhal.space/spanish-path/privacy/
+  Terms (EULA) URL:   https://kinzhal.space/spanish-path/terms/
 
 Tashreeh 3D
   Marketing URL:      https://kinzhal.space/tashreeh-3d/
